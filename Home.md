@@ -1,2 +1,3 @@
 Welcome to the bat-distribution-connectivity wiki!
-test
+
+click here to go to [test](/test_page.md)
