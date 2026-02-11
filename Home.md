@@ -14,7 +14,11 @@ Though it is mostly a R language project, we use conda to maintain both R and
 python libraries. So if you dont have it installed follow the instructions given
 [on the official page](https://docs.conda.io/projects/conda/en/latest/user-guide/install/linux.html).
 
-## 2. Getting and setting up your data
+## [[2. Getting and setting up your data | 2.-Getting-and-setting-up-your-data]]
 
 Some data can be downloaded, some must be calculated with the scripts located in
-the data_management folder. <!--TODO: add link to data_management folder-->
+the [data_management folder](https://github.com/Charlotte-Roemer/bat-distribution-connectivity/tree/main/data_management), other will be extracted with the [[Pipeline_GIS.R script | 3.-Extracting-variables]].
+
+## [[3. Extracting variables | 3.-Extracting-variables]]
+
+
