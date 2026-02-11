@@ -18,6 +18,8 @@ vim variables.R
 ```
 
 ```R
+# variables.R
+
 project_path <- "complete location to the bat-distribution-connectivity
     folder"
 data_path <- "complete location to your data path (where observations, GIS
