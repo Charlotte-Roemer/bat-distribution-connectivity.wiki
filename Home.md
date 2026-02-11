@@ -8,7 +8,7 @@ is developped considering that you have access to a computing platform, such as
 [in2p3](https://doc.cc.in2p3.fr/en-index.html) running linux and [SLURM job
 manager](https://slurm.schedmd.com/).
 
-## [[1. Setting your environment up | 1. Setting your environment up]]
+## [[1. Setting your environment up | 1-Setting-your-environment-up]]
 
 Though it is mostly a R language project, we use conda to maintain both R and
 python libraries. So if you dont have it installed follow the instructions given
