@@ -1,3 +1,5 @@
+# 1. Setting your environment up
+
 ## 1.1 Installing conda environment
 
 After cloning the repo on your machine and with conda/miniconda installed, run the following to install the conda environment:
