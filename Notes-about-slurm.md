@@ -113,3 +113,18 @@ for bat in "${bat_species[@]}";
     done;
 
 ```
+
+In the same way, it is possible to nest for loops in order to combine modalities :
+
+```bash
+export bat_species=(Minsch Barbar Nyclei Nyclas Nycnoc Eptser Eptnil Pipkuh Pipnat Pippip Pippyg Rhifer)
+export threshold=(50 90 weighted)
+
+for bat in "${bat_species[@]}";
+    do
+        for level in "${threshold[@]}";
+            do 
+                run_mod.slurm $bat $level;
+            done;
+    done;
+```
