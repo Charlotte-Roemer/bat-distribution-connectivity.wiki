@@ -25,7 +25,7 @@ Though it is mostly a R language project, we use conda to maintain both R and
 python libraries. So if you dont have it installed follow the instructions given
 [on the official page](https://docs.conda.io/projects/conda/en/latest/user-guide/install/linux.html).
 
-Follow the steps listed in the [[ 1.-Setting-your-environment-up | first part of this tutorial ]])
+Follow the steps listed in the [first part of this tutorial](https://github.com/Charlotte-Roemer/bat-distribution-connectivity/wiki/1.-Setting-your-environment-up).
 
 ## [[2. Getting and setting up your data | 2.-Getting-and-setting-up-your-data]]
 
