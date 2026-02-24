@@ -8,13 +8,24 @@ is developped considering that you have access to a computing platform, such as
 [in2p3](https://doc.cc.in2p3.fr/en-index.html) running linux and [SLURM job
 manager](https://slurm.schedmd.com/).
 
+Nota : all the section titles on this page link to our [wiki](https://github.com/Charlotte-Roemer/bat-distribution-connectivity/wiki) that acts as a
+tutorial for running the pipeline.
+
 ## [[1. Setting your environment up | 1.-Setting-your-environment-up]]
+
+First, clone this repository : click the green "Code" button above and copy the
+https link, go to your platform of choice and run :
+
+```bash
+# from in2p3 ssh session or other platform
+git clone https://github.com/Charlotte-Roemer/bat-distribution-connectivity.git
+```
 
 Though it is mostly a R language project, we use conda to maintain both R and
 python libraries. So if you dont have it installed follow the instructions given
 [on the official page](https://docs.conda.io/projects/conda/en/latest/user-guide/install/linux.html).
 
-Follow the steps listed in the [first part of this tutorial](https://github.com/Charlotte-Roemer/bat-distribution-connectivity/wiki/1.-Setting-your-environment-up)
+Follow the steps listed in the [[ 1.-Setting-your-environment-up | first part of this tutorial ]])
 
 ## [[2. Getting and setting up your data | 2.-Getting-and-setting-up-your-data]]
 
@@ -23,4 +34,5 @@ the [data_management folder](https://github.com/Charlotte-Roemer/bat-distributio
 
 ## [[3. Extracting variables | 3.-Extracting-variables]]
 
+Once t
 
