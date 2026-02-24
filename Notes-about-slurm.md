@@ -8,6 +8,61 @@ depth usage refer to [slurm’s documentation](https://slurm.schedmd.com/documen
 Since I’ve last used slurm on the in2p3 cluster, all the exemples to come
 reflect the parameters for this specific platform.
 
+## 0. Terminal basics
+
+### 0.1 Commands
+All along this wiki we will use commands that are meant to be ran in a linux
+terminal (bash), in order to follow you must understands some of its basics :
+- ~ : home (that’s where your terminal session usually starts).
+- . : dot represents the current directory.
+- .. : two consecutive dots represent the parent directory.
+- ls : lists the content of the directory you are in.
+- pwd : tells you in which directory you are.
+- cd : change directory, is used to move to a different directory.
+- mv : move, displace or rename files and directories.
+- cp : copy file and directories.
+- nano : nano is a text editor (nano file.txt, run Ctrl+X to save and escape
+when finished).
+
+For a more thorough tutorial about linux you can refer to [this
+page](https://itsfoss.com/linux-terminal-basics) or any of the numerous webpages
+that do the same.
+
+### 0.2 About the code blocs in this tutorial
+
+In this tutorial we use a lot of code blocs that can be of two types :
+
+#### 0.2.1 text/script files
+
+If they start with a '#' followed by a file name, it means that we are showing a
+text file (probably some script) either for your understanding, or because you
+need to edit it to adapt the script to your session. 
+
+The fist '#' followed by the file name must not appear in the real file, it is just
+an indication.
+
+```bash
+# some_file.py
+
+# here you can modify the variables as you want :
+
+a = 1
+b = 2
+print(a + b)
+```
+
+#### 0.2.2 Command calls
+
+If there is no file name at the start, it means that the following lines are
+commands to run in your terminal directly, everything after '#' is ignored and
+can thus be used as comments and indications about what is happening.
+
+
+```bash
+cd your_project # means you must change directory to your main project
+Rscript your_script.R
+```
+
 ## 1. Basics
 
 A slurm script sets ressources for a given job (time, cpus, memory...) as wel
@@ -16,6 +71,10 @@ as elements to follow the job’s progress (job-name, email updates).
 Here is an example of a basic slurm script on in2p3 with 3 days of running time,
 single tasked and 140Go of RAM. It will send an email to the user when finishing
 or failing.
+
+(notice the first line that indicates a file 'example.slurm'), be careful, slurm
+files **must** start with '#!/bin/bash', and the following lines starting by
+\#SBATCH are not comments but parameters for slurm
 
 ```bash
 # example.slurm

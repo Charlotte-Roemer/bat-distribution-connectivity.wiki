@@ -8,8 +8,11 @@ is developped considering that you have access to a computing platform, such as
 [in2p3](https://doc.cc.in2p3.fr/en-index.html) running linux and [SLURM job
 manager](https://slurm.schedmd.com/).
 
-Nota : all the section titles on this page link to our [wiki](https://github.com/Charlotte-Roemer/bat-distribution-connectivity/wiki) that acts as a
-tutorial for running the pipeline.
+Everybody might not be at ease with working in a linux terminal, in the Notes
+about SLURM section we mention or link to ressources about some of the basics that are necessary to edit and run scripts from the terminal.
+
+Nota : all the section titles on this page link to the different parts of the
+wiki, that acts as a tutorial for running the pipeline.
 
 ## [[1. Setting your environment up | 1.-Setting-your-environment-up]]
 
@@ -30,9 +33,12 @@ Follow the steps listed in the [first part of this tutorial](https://github.com/
 ## [[2. Getting and setting up your data | 2.-Getting-and-setting-up-your-data]]
 
 Some data can be downloaded, some must be calculated with the scripts located in
-the [data_management folder](https://github.com/Charlotte-Roemer/bat-distribution-connectivity/tree/main/data_management), other will be extracted with the [[Pipeline_GIS.R script | 3.-Extracting-variables]].
+the [data_management folder](https://github.com/Charlotte-Roemer/bat-distribution-connectivity/tree/main/data_management), other will be extracted with the [Pipeline_GIS.R script](https://github.com/Charlotte-Roemer/bat-distribution-connectivity/wiki/3.-Extracting-variables).
 
 ## [[3. Extracting variables | 3.-Extracting-variables]]
 
-Once t
+Once the data sources are available, we can extract the variables for both the
+training dataset and the predict dataset. It is all detailled in the [wiki](https://github.com/Charlotte-Roemer/bat-distribution-connectivity/wiki/3.-Extracting-variables).
+
+
 
