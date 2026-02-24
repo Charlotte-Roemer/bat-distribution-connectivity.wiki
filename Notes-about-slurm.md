@@ -74,7 +74,7 @@ or failing.
 
 (notice the first line that indicates a file 'example.slurm'), be careful, slurm
 files **must** start with '#!/bin/bash', and the following lines starting by
-\#SBATCH are not comments but parameters for slurm
+'\#SBATCH' are not comments but parameters for slurm)
 
 ```bash
 # example.slurm
