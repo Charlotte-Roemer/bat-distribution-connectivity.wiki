@@ -14,6 +14,7 @@ about SLURM section we mention or link to ressources about some of the basics th
 Nota : all the section titles on this page link to the different parts of the
 wiki, that acts as a tutorial for running the pipeline.
 
+![Illustration of the main pipeline]()
 ## [[1. Setting your environment up | 1.-Setting-your-environment-up]]
 
 First, clone this repository : click the green "Code" button above and copy the
