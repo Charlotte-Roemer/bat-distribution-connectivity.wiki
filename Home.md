@@ -44,4 +44,8 @@ Once the data sources are available, we can extract the variables for both the
 training dataset and the predict dataset. It is all detailled in the [wiki](https://github.com/Charlotte-Roemer/bat-distribution-connectivity/wiki/3.-Extracting-variables).
 
 
+## [[3. Training models and predicting maps | 3.-Training-models-and-predicting-maps]]
+
+with our data_train.csv and data_pred.csv, we can now evaluate our models and
+start predicting maps. Go to the [associated section](https://github.com/Charlotte-Roemer/bat-distribution-connectivity/wiki/4.-Training-models-and-predicting-maps) for more informations.
 
