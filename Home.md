@@ -49,3 +49,10 @@ training dataset and the predict dataset. It is all detailled in the [wiki](http
 with our data_train.csv and data_pred.csv, we can now evaluate our models and
 start predicting maps. Go to the [associated section](https://github.com/Charlotte-Roemer/bat-distribution-connectivity/wiki/4.-Training-models-and-predicting-maps) for more informations.
 
+
+## [[5. Plotting, analyzing and extras | 5.-Plotting,-analyzing-and-extras]
+
+In the extra_scripts folder, you’ll find scripts to analyze and compare the
+different models as well as the necessary to plot maps by species.
+
+more coming soon
