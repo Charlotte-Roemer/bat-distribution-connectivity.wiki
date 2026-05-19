@@ -10,6 +10,7 @@ sbatch Create_patches_for_connectivity_model.R "Pippip" "90" "france_met" "None"
 ```
 
 If several species:
+```bash
 export bat_species=(Minsch Barbar Nyclei Nyclas Nycnoc Eptser Eptnil Pipkuh Pipnat Pippip Pippyg Rhifer)
 
 for bat in "${bat_species[@]}";
@@ -28,6 +29,7 @@ sbatch Connectivity_model.R "Pippip" "90" "france_met" "None" "acticlass" "all" 
 ```
 
 If several species:
+```bash
 export bat_species=(Minsch Barbar Nyclei Nyclas Nycnoc Eptser Eptnil Pipkuh Pipnat Pippip Pippyg Rhifer)
 
 for bat in "${bat_species[@]}";
