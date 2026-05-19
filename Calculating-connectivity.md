@@ -4,13 +4,37 @@ The goal here is to use the distribution predictions to define patches (hotspots
 
 You can run the script for one or several species and for a specific type of model:
 
+One species:
 ```bash
 sbatch Create_patches_for_connectivity_model.R "Pippip" "90" "france_met" "None" "acticlass" "all" "2026-05-01"
 ```
 
+If several species:
+export bat_species=(Minsch Barbar Nyclei Nyclas Nycnoc Eptser Eptnil Pipkuh Pipnat Pippip Pippyg Rhifer)
+
+for bat in "${bat_species[@]}";
+    do
+        sbatch Create_patches_for_connectivity_model.slurm $bat 90 "france_met" "None" "acticlass" "all" "2026-05-01";
+    done;
+```
+
 ## 5.2 Calculating connectivity
 
+You can run the script for one or several species and for a specific type of model:
 
-## 5.3 Stacking results
+One species:
+```bash
+sbatch Connectivity_model.R "Pippip" "90" "france_met" "None" "acticlass" "all" "2026-05-01" "15"
+```
 
+If several species:
+export bat_species=(Minsch Barbar Nyclei Nyclas Nycnoc Eptser Eptnil Pipkuh Pipnat Pippip Pippyg Rhifer)
+
+for bat in "${bat_species[@]}";
+    do
+        sbatch Connectivity_model.slurm $bat 90 "france_met" "None" "acticlass" "all" "2026-05-01" "15";
+    done;
+```
+
+## 5.3 Stack results
 
