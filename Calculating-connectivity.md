@@ -21,7 +21,7 @@ for bat in "${bat_species[@]}";
 
 ## 5.2 Calculating connectivity
 
-You can run the script for one or several species and for a specific type of model:
+You can run the script for one or several species and for a specific type of model. The last option is theta (15 is default), the degree of randomness of the walk:
 
 One species:
 ```bash
