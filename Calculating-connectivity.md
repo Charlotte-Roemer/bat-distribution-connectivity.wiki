@@ -2,7 +2,7 @@ The goal here is to use the distribution predictions to define patches (hotspots
 
 ## 5.1 Designing patches
 
-You can run the script for one or several species and for a specific type of model. The last argument is whather you trained models for each season separately ("season") or for the whole year ("year").
+You can run the script for one or several species and for a specific type of model. The last argument is whether you trained models for each season separately ("season") or for the whole year ("year").
 
 One species:
 ```bash
