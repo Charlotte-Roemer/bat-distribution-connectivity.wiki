@@ -6,7 +6,7 @@ You can run the script for one or several species and for a specific type of mod
 
 One species:
 ```bash
-sbatch Create_patches_for_connectivity_model.R "Pippip" "90" "france_met" "None" "acticlass" "all" "2026-05-01" "season"
+sbatch Create_patches_for_connectivity_model.slurm "Pippip" "90" "france_met" "None" "acticlass" "all" "2026-05-01" "season"
 ```
 
 If several species:
