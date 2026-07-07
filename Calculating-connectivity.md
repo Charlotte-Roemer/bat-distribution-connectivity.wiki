@@ -40,3 +40,19 @@ for bat in "${bat_species[@]}";
 
 ## 5.3 Stack results
 
+You can run the script for one or several species. Paths will be stacked for spring and for autumn.
+
+One species:
+```bash
+sbatch Stack_results.slurm "90" "Pipnat "french_neighbours"
+```
+
+If several species:
+```bash
+export bat_species=(Minsch Barbar Nyclei Nyclas Nycnoc Eptser Eptnil Pipkuh Pipnat Pippip Pippyg Rhifer)
+
+for bat in "${bat_species[@]}";
+    do
+        sbatch Stack_results.slurm 90 $bat "french_neighbours";
+    done;
+```
