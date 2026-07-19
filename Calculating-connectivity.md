@@ -21,11 +21,11 @@ for bat in "${bat_species[@]}";
 
 ## 5.2 Calculating connectivity
 
-You can run the script for one or several species and for a specific type of model. The last option is theta (15 is default), the degree of randomness of the walk:
+You can run the script for one or several species and for a specific type of model. The option theta (15 as default) is the degree of randomness of the walk. You have to select the season to run the paths.
 
 One species:
 ```bash
-sbatch Connectivity_model.R "Pippip" "90" "france_met" "None" "acticlass" "all" "2026-05-01" "15"
+sbatch Connectivity_model.R "Pippip" "90" "france_met" "None" "acticlass" "all" "2026-05-01" "15" "spring"
 ```
 
 If several species:
@@ -34,7 +34,7 @@ export bat_species=(Minsch Barbar Nyclei Nyclas Nycnoc Eptser Eptnil Pipkuh Pipn
 
 for bat in "${bat_species[@]}";
     do
-        sbatch Connectivity_model.slurm $bat 90 "france_met" "None" "acticlass" "all" "2026-05-01" "15";
+        sbatch Connectivity_model.slurm $bat 90 "france_met" "None" "acticlass" "all" "2026-05-01" "15" "spring";
     done;
 ```
 
